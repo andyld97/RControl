@@ -38,7 +38,7 @@ namespace RControl
             if (System.Environment.OSVersion.Platform == PlatformID.Unix)
                 DEFAULT_SERIAL_PORT_NAME = "/dev/ttyUSB0";
             else if (System.Environment.OSVersion.Platform == PlatformID.Win32NT)
-                DEFAULT_SERIAL_PORT_NAME = "COM1";
+                DEFAULT_SERIAL_PORT_NAME = "COM9";
 
             // Parse arguments
             if (args.Length == 1 && CheckParameter(args[0], PARAM_HELP))
@@ -294,8 +294,8 @@ namespace RControl
                 string.Empty
             };
 
-            string[] explainations = new string[]
-            {
+            string[] explainations =
+            [
                 "Shows the documentation",
                 "Port: Default port is /dev/ttyUSB0 for usage on Linux with Mono.",
                 "Switch all relays off on each card",
@@ -313,7 +313,7 @@ namespace RControl
                 "This command returns the state of all cards like AAAAAAAABBBBBBBB...",
                 "This command returns the state of the selected card",
                 "No command returns always the state of card 1"
-            };
+            ];
 
             var documentationTable = new ConsoleTables.ConsoleTable("Command", "Description");
             for (int i = 0; i < commands.Length; i++)

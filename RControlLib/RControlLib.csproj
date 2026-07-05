@@ -1,10 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
-	  <AssemblyVersion>1.0.4</AssemblyVersion>
+    <TargetFramework>net10.0</TargetFramework>
+	  <AssemblyVersion>1.0.5</AssemblyVersion>
 	  <Title>RControlLib</Title>
-	  <Copyright>Code A Software @ 2023-2024</Copyright>
+	  <Copyright>Code A Software @ 2023-202</Copyright>
 	  <PackageProjectUrl>https://github.com/andyld97/RControl</PackageProjectUrl>
 	  <RepositoryUrl>https://github.com/andyld97/RControl</RepositoryUrl>
 	  <PackageTags>8 Port Relaycard</PackageTags>
@@ -12,8 +12,8 @@
 	  <GenerateDocumentationFile>True</GenerateDocumentationFile>
 	  <PackageReadmeFile>README.md</PackageReadmeFile>
 	  <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\$(AssemblyName).xml</DocumentationFile>
-	  <FileVersion>1.0.4</FileVersion>
-	  <Version>1.0.1</Version>
+	  <FileVersion>1.0.5</FileVersion>
+	  <Version>1.0.2</Version>
 	  <Description>A library which you can use to send commands/retrieve info using a Conrad 8-channel relay card. </Description>
   </PropertyGroup>
 
@@ -25,7 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="System.IO.Ports" Version="7.0.0" />
+    <PackageReference Include="System.IO.Ports" Version="10.0.9" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RControl/RControl.csproj" />
+  <Project Path="RControlLib/RControlLib.csproj" />
+</Solution>
