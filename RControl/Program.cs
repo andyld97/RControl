@@ -38,7 +38,7 @@ namespace RControl
             if (System.Environment.OSVersion.Platform == PlatformID.Unix)
                 DEFAULT_SERIAL_PORT_NAME = "/dev/ttyUSB0";
             else if (System.Environment.OSVersion.Platform == PlatformID.Win32NT)
-                DEFAULT_SERIAL_PORT_NAME = "COM9";
+                DEFAULT_SERIAL_PORT_NAME = "COM1";
 
             // Parse arguments
             if (args.Length == 1 && CheckParameter(args[0], PARAM_HELP))
@@ -140,7 +140,7 @@ namespace RControl
                             if (args[0].Contains(","))
                             {
                                 // Command is addressed to a single card
-                                string[] commandData = args[0].Split(new string[] { "," }, StringSplitOptions.RemoveEmptyEntries);
+                                string[] commandData = args[0].Split([","], StringSplitOptions.RemoveEmptyEntries);
 
                                 if (commandData.Length == 2)
                                 {
@@ -228,7 +228,7 @@ namespace RControl
             }
             catch (Exception e)
             {
-                Console.Write("ERROR: " + e.Message);
+                Console.Write($"ERROR: {e.Message}");
             }
         }
 
@@ -269,7 +269,7 @@ namespace RControl
         private static void PrintDocumentation()
         {
             string data =
-                "Documentation for RelayControl.exe v1.0.3" + Environment.NewLine +
+                "Documentation for RelayControl.exe v1.0.4" + Environment.NewLine +
                 "----------------------------------" + Environment.NewLine;
 
             Console.WriteLine(data);
@@ -297,7 +297,7 @@ namespace RControl
             string[] explainations =
             [
                 "Shows the documentation",
-                "Port: Default port is /dev/ttyUSB0 for usage on Linux with Mono.",
+                "Port: Default port is /dev/ttyUSB0 for usage on Linux / COM1 on Windows.",
                 "Switch all relays off on each card",
                 "Switch all relays off on Card X",
                 "Handle Relay r on Card1 as a Taster (Switch on and after a delay off)",
