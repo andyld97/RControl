@@ -13,7 +13,7 @@
 	  <PackageReadmeFile>README.md</PackageReadmeFile>
 	  <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\$(AssemblyName).xml</DocumentationFile>
 	  <FileVersion>1.0.7</FileVersion>
-	  <Version>1.0.7</Version>
+	  <Version>1.0.4</Version>
 	  <Description>A library which you can use to send commands/retrieve info using a Conrad 8-channel relay card. </Description>
   </PropertyGroup>
 
